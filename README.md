@@ -61,7 +61,7 @@ These files are data and carry their sources' licences, not one for the whole re
 ## How they are built
 
 With the app's `tools/mkdicts.sh` (`./gradlew optionalDicts` in the
-[app's repository](https://github.com/AnessZurba/hackerskeyboard)), which uses AOSP's own
+app's source, which is private), which uses AOSP's own
 dicttool (`tools/aosp-dicttool/makedict.sh`, built from LatinIME at the commit above) and,
 for the Leipzig languages, `tools/mkcombined.py` to turn the corpora's `*-words.txt` into a
 word list first. The build is deterministic (the header date is fixed), so the same sources
