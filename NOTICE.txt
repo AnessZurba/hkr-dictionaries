@@ -1,0 +1,58 @@
+Optional word suggestion dictionaries for Hacker's Keyboard (AOSP binary dictionary format v2)
+==============================================================================================
+
+These files are data, not code, and are distributed under their own licences, which
+differ from the app's (Apache License 2.0). Download the one for your language, then in the
+keyboard's settings open Word suggestions > Dictionaries and import it with "Browse".
+They were built with tools/mkdicts.sh of the keyboard's source (AOSP's own dicttool,
+tools/aosp-dicttool/makedict.sh, and tools/mkcombined.py) from the sources below.
+SHA256SUMS has the files' checksums.
+
+AOSP LatinIME word lists
+    Source: https://android.googlesource.com/platform/packages/inputmethods/LatinIME ,
+    dictionaries/<list>.combined.gz at commit 127336e9f29d69607eab55982324b210279ae8c5.
+    Licence: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+    Copyright (C) The Android Open Source Project.
+    Changes: none (converted as is, with a code point table).
+
+Leipzig Corpora Collection word frequency lists
+    Source: Leipzig Corpora Collection (Wortschatz, Leipzig University),
+    https://wortschatz.uni-leipzig.de/en/download (news corpora, "*-words.txt").
+    Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+    https://creativecommons.org/licenses/by/4.0/ ; these dictionaries are CC BY 4.0 too.
+    Citation: D. Goldhahn, T. Eckart, U. Quasthoff: Building Large Monolingual
+    Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages.
+    In: Proceedings of LREC 2012.
+    Changes: the counts of the corpora were added up; only words of the language's letters
+    were kept (apostrophes and hyphens only between letters); case variants counted as one
+    word, spelt as most often; words seen once dropped; the most frequent kept and turned
+    into dictionary frequencies (210 + 21 * log10(count / top count)).
+
+Files
+    main_cs.dict  Čeština  171544 words  AOSP cs_wordlist (Apache 2.0)
+    main_da.dict  Dansk  178449 words  AOSP da_wordlist (Apache 2.0)
+    main_de.dict  Deutsch  205888 words  AOSP de_wordlist (Apache 2.0)
+    main_el.dict  Ελληνικά  184303 words  AOSP el_wordlist (Apache 2.0)
+    main_es.dict  Español  236193 words  AOSP es_wordlist (Apache 2.0)
+    main_fi.dict  Suomi  223363 words  AOSP fi_wordlist (Apache 2.0)
+    main_fr.dict  Français  190425 words  AOSP fr_wordlist (Apache 2.0)
+    main_hr.dict  Hrvatski  210081 words  AOSP hr_wordlist (Apache 2.0)
+    main_it.dict  Italiano  172831 words  AOSP it_wordlist (Apache 2.0)
+    main_lt.dict  Lietuvių  198160 words  AOSP lt_wordlist (Apache 2.0)
+    main_lv.dict  Latviešu  200570 words  AOSP lv_wordlist (Apache 2.0)
+    main_nb.dict  Norsk bokmål  171008 words  AOSP nb_wordlist (Apache 2.0)
+    main_nl.dict  Nederlands  178444 words  AOSP nl_wordlist (Apache 2.0)
+    main_pl.dict  Polski  195099 words  AOSP pl_wordlist (Apache 2.0)
+    main_pt.dict  Português (Brasil)  170044 words  AOSP pt_BR_wordlist (Apache 2.0)
+    main_pt_pt.dict  Português (Portugal)  218457 words  AOSP pt_PT_wordlist (Apache 2.0)
+    main_ro.dict  Română  1125204 words  AOSP ro_wordlist (Apache 2.0)
+    main_ru.dict  Русский  220492 words  AOSP ru_wordlist (Apache 2.0)
+    main_sl.dict  Slovenščina  59998 words  AOSP sl_wordlist (Apache 2.0)
+    main_sr.dict  Српски  191608 words  AOSP sr_wordlist (Apache 2.0)
+    main_sv.dict  Svenska  196739 words  AOSP sv_wordlist (Apache 2.0)
+    main_tr.dict  Türkçe  180841 words  AOSP tr_wordlist (Apache 2.0)
+    main_uk.dict  Українська  200000 words  Leipzig ukr_news_2023_1M + ukr_news_2022_1M (CC BY 4.0)
+    main_bg.dict  Български  200000 words  Leipzig bul_news_2022_1M + bul_news_2020_1M (CC BY 4.0)
+    main_hu.dict  Magyar  200000 words  Leipzig hun_news_2023_1M + hun_news_2022_1M (CC BY 4.0)
+    main_sk.dict  Slovenčina  200000 words  Leipzig slk_newscrawl_2016_1M + slk_newscrawl_2015_1M (CC BY 4.0)
+    main_ca.dict  Català  136335 words  Leipzig cat_newscrawl_2016_1M + cat_news_2022_300K (CC BY 4.0)
