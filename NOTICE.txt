@@ -28,6 +28,21 @@ Leipzig Corpora Collection word frequency lists
     word, spelt as most often; words seen once dropped; the most frequent kept and turned
     into dictionary frequencies (210 + 21 * log10(count / top count)).
 
+Hebrew (main_iw.dict)
+    Source: the AOSP LatinIME iw_wordlist above. Licence: Apache License 2.0.
+    Changes: words with Latin letters or digits, and run-together words with a final
+    letter inside, were dropped. The list has no niqqud.
+
+Arabic (main_ar.dict)
+    Source: Leipzig Corpora Collection, corpora ara_news_2020_1M (CC BY 4.0) and
+    ara_wikipedia_2021_1M (Wikipedia text, CC BY-SA 4.0).
+    Licence of this dictionary: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+    (share-alike because of the Wikipedia counts).
+    Changes: the counts of both corpora were added up after removing harakat, the
+    superscript alef and tatweel (NFKC); only single words made of the 36 letters of the
+    Arabic alphabet (U+0621-U+063A, U+0641-U+064A) were kept; the 150,000 most frequent
+    were turned into dictionary frequencies (210 + 21 * log10(count / top count)).
+
 Files
     main_cs.dict  Čeština  171544 words  AOSP cs_wordlist (Apache 2.0)
     main_da.dict  Dansk  178449 words  AOSP da_wordlist (Apache 2.0)
@@ -56,3 +71,5 @@ Files
     main_hu.dict  Magyar  200000 words  Leipzig hun_news_2023_1M + hun_news_2022_1M (CC BY 4.0)
     main_sk.dict  Slovenčina  200000 words  Leipzig slk_newscrawl_2016_1M + slk_newscrawl_2015_1M (CC BY 4.0)
     main_ca.dict  Català  136335 words  Leipzig cat_newscrawl_2016_1M + cat_news_2022_300K (CC BY 4.0)
+    main_iw.dict  עברית  94728 words  AOSP iw_wordlist, cleaned up (Apache 2.0)
+    main_ar.dict  العربية  150000 words  Leipzig ara_news_2020_1M + ara_wikipedia_2021_1M (CC BY-SA 4.0)

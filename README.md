@@ -2,8 +2,8 @@
 
 Optional main dictionaries for the word suggestions of Hacker's Keyboard 2 AZ
 (Android package `kr.jcb1ee.hackerskeyboard2`), one file per language, in AOSP LatinIME's
-binary dictionary format (version 2). The app ships English, Hebrew and Arabic; the
-languages below are downloads from this repository.
+binary dictionary format (version 2). The app ships English; the languages below are
+downloads from this repository.
 
 ## Files
 
@@ -40,16 +40,20 @@ each file's source, licence and changes.
 | main_hu.dict | Magyar | 200,000 | Leipzig hun_news 2022 + 2023 | CC BY 4.0 |
 | main_sk.dict | Slovenčina | 200,000 | Leipzig slk_newscrawl 2015 + 2016 | CC BY 4.0 |
 | main_ca.dict | Català | 136,335 | Leipzig cat_newscrawl 2016 + cat_news 2022 | CC BY 4.0 |
+| main_iw.dict | עברית | 94,728 | AOSP iw_wordlist, cleaned up | Apache 2.0 |
+| main_ar.dict | العربية | 150,000 | Leipzig ara_news 2020 + ara_wikipedia 2021 | CC BY-SA 4.0 |
 
 ## Licences
 
 These files are data and carry their sources' licences, not one for the whole repository:
 
-- **AOSP word lists** (the 22 files marked Apache 2.0): the word lists of
+- **AOSP word lists** (the 23 files marked Apache 2.0): the word lists of
   [AOSP LatinIME](https://android.googlesource.com/platform/packages/inputmethods/LatinIME)
   (`dictionaries/<list>_wordlist.combined.gz`, commit `127336e9f29d69607eab55982324b210279ae8c5`),
   Copyright (C) The Android Open Source Project, under the
-  [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Converted unchanged.
+  [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Converted unchanged,
+  except Hebrew: words with Latin letters or digits, and run-together words with a final
+  letter inside, dropped.
 - **Leipzig Corpora Collection** (uk, bg, hu, sk, ca): word frequency lists of the
   [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) (Wortschatz,
   Leipzig University), news corpora only, under
@@ -57,6 +61,11 @@ These files are data and carry their sources' licences, not one for the whole re
   too. Changes (merging, filtering, reducing to the most frequent words) are described in
   NOTICE.txt. Please cite: D. Goldhahn, T. Eckart, U. Quasthoff: *Building Large Monolingual
   Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages.* LREC 2012.
+- **Arabic** (main_ar.dict): word frequencies of the Leipzig Corpora Collection's
+  `ara_news_2020_1M` (CC BY 4.0) and `ara_wikipedia_2021_1M` corpora; Wikipedia text is
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so this dictionary is
+  CC BY-SA 4.0. Changes (diacritics removed, Arabic letters only, the 150,000 most frequent
+  words) are in NOTICE.txt.
 
 ## How they are built
 
